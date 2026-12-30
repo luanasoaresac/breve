@@ -1,0 +1,10 @@
+# Resultado da montagem do APK
+android/saida/
+*.apk
+
+# Chave que assina o app: nunca publicar
+*.keystore
+*.jks
+
+.DS_Store
+Thumbs.db
