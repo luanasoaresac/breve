@@ -37,6 +37,10 @@ As notas do APK e as do navegador ficam separadas.
 
 Ao tocar em **Transcrever**, o app pede para baixar o transcritor, cerca de 100 MB. Use o Wi-Fi e deixe o app aberto até terminar.
 
+## Atualizar
+
+Baixe o `Breve.apk` novo e instale por cima, sem desinstalar. As notas continuam no lugar. Na 1.1, o app baixa o transcritor mais uma vez, na primeira transcrição.
+
 ## Montar o APK
 
 Só é necessário para quem quer mudar o código. No Ubuntu 24.04 ou no WSL do Windows:

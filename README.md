@@ -1,6 +1,6 @@
 # Breve
 
-![Quatro telas do Breve: notas agrupadas por dia, nota de texto, gravação de áudio em andamento e configurações](docs/capa.png)
+![Quatro telas do Breve: notas agrupadas por dia e em pastas, nota de texto, gravação de áudio em andamento e configurações no modo escuro](docs/capa.png)
 
 [Abrir no navegador](https://luanasoaresac.github.io/breve/) · [Baixar o APK para Android](https://github.com/luanasoaresac/breve/releases/latest)
 
@@ -13,10 +13,17 @@ Aplicativos de notas costumam pedir decisões antes da primeira palavra: pasta, 
 ## O que dá para fazer
 
 - **Texto:** negrito, itálico, dois níveis de título, lista, checklist, ditado e contador de caracteres
-- **Áudio:** gravar, dar um título, ouvir e transcrever se precisar. A transcrição pode virar uma nota de texto
+- **Áudio:** gravar, dar um título, ouvir e transcrever se precisar. A nota de áudio pode virar nota de texto sem perder a gravação
 - **Lista:** itens para marcar, com a contagem do que já foi feito
-- Buscar, filtrar por tipo, copiar e desfazer ao apagar
-- Escolher a cor de destaque (vermelho, azul ou verde) e o modo claro, escuro ou igual ao do celular
+- **Pastas:** juntar notas de um mesmo assunto, como uma pesquisa
+- **Busca:** por nome, texto, pasta ou data (`29/12`, `dezembro`, `ontem`), com botão de calendário
+- **Segurar uma nota:** mover para uma pasta, com opção de desfazer, ou excluir, com confirmação
+- Escolher a cor de destaque (vermelho, azul ou amarelo) e o modo claro, escuro ou igual ao do celular
+
+## Duas referências escondidas
+
+- **O gravador** repete a grade do rádio-toca-discos de Dieter Rams: 131 furos iguais, um no centro e seis anéis. Com a voz, os anéis se abrem do centro para fora
+- **As cores** são as três primárias associadas à Bauhaus
 
 ## Como usar no celular
 
@@ -81,14 +88,24 @@ Para montar o APK, veja [docs/INSTALAR.md](docs/INSTALAR.md#montar-o-apk).
 ## Limites conhecidos
 
 - As notas não passam de um aparelho para outro. Desinstalar o app ou limpar os dados apaga tudo
+- Excluir uma nota é definitivo: não existe lixeira
 - A gravação para e é salva quando a pessoa sai do app
-- A transcrição pode errar nomes próprios e fala com ruído, e em celulares mais simples pode demorar mais que o próprio áudio
+- A transcrição pode errar nomes próprios e fala com ruído, ou repetir um trecho. Em celulares mais simples pode demorar mais que o próprio áudio
 
 ## Como foi feito
 
 Definição do problema, requisitos e decisões de interface são meus. O código foi escrito com o Claude, em conversa: eu descrevia o que precisava, testava e pedia os ajustes. As decisões estão em [docs/PROCESSO.md](docs/PROCESSO.md).
 
 ## Versões
+
+### Versão 1.1, janeiro de 2027
+
+- Pastas, busca por data e opções ao segurar uma nota
+- Gravador com a grade em anéis e animação mais fluida
+- Cores vermelho, azul e amarelo. O verde saiu
+- A nota de áudio vira nota de texto sem criar uma cópia
+- Ícone redesenhado, com menos pontos, para funcionar em tamanho pequeno
+- Correção: na 1.0.1, a transcrição de áudio gravado não funcionava
 
 ### Versão 1, dezembro de 2026
 
@@ -102,6 +119,7 @@ Definição do problema, requisitos e decisões de interface são meus. O códig
 ## Próximos passos
 
 - Exportar e importar as notas, para ter uma cópia de segurança
+- Arrastar uma nota para dentro de uma pasta
 - Reordenar os itens da lista
 - Testar com outras pessoas e em aparelhos diferentes
 
@@ -115,4 +133,4 @@ A fonte, os ícones e o transcritor são de terceiros e têm licenças próprias
 
 ## Créditos
 
-Criado e mantido por [@luanasoaresac](https://github.com/luanasoaresac). Código escrito com o Claude, da Anthropic. Referências visuais: [Tweek](https://tweek.so/) e o trabalho de Dieter Rams. Este projeto não tem ligação com nenhum dos dois.
+Criado e mantido por [@luanasoaresac](https://github.com/luanasoaresac). Código escrito com o Claude, da Anthropic. Referências visuais: [Tweek](https://tweek.so/) o trabalho de Dieter Rams e a Bauhaus. Este projeto não tem ligação com nenhum deles.

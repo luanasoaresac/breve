@@ -23,6 +23,7 @@ Só a versão mais recente recebe correções.
 ## O que ele não protege
 
 - As notas não têm senha nem criptografia própria. Quem desbloqueia o celular consegue abri-las
+- Excluir uma nota é definitivo. Não existe lixeira nem cópia
 - O transcritor é código de terceiros, baixado do jsDelivr e do Hugging Face. Ele roda separado da tela, mas na mesma área do app onde ficam as notas. Quem nunca usa a transcrição de áudio gravado não o baixa
 - O ditado depende do serviço de voz do Android ou do navegador, que pode processar a fala na internet
 - Na versão do navegador, outras páginas publicadas no mesmo endereço (`luanasoaresac.github.io`) compartilham o espaço de armazenamento

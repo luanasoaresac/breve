@@ -14,6 +14,7 @@ import android.os.Bundle;
 import android.speech.RecognitionListener;
 import android.speech.RecognizerIntent;
 import android.speech.SpeechRecognizer;
+import android.view.HapticFeedbackConstants;
 import android.view.View;
 import android.view.WindowManager;
 import android.webkit.JavascriptInterface;
@@ -314,6 +315,17 @@ public class MainActivity extends Activity {
                 public void run() {
                     ClipboardManager c = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
                     c.setPrimaryClip(ClipData.newPlainText("Breve", t));
+                }
+            });
+        }
+
+        /** Vibração curta ao segurar uma nota. Respeita o ajuste do celular e não pede permissão. */
+        @JavascriptInterface
+        public void toque() {
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    web.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);
                 }
             });
         }

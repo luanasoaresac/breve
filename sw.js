@@ -1,6 +1,6 @@
 /* Guarda o app no aparelho para abrir sem internet.
    Arquivos do app: tenta a rede primeiro, para pegar atualizações. Biblioteca do transcritor: usa a cópia guardada. */
-const CACHE = 'breve-2';
+const CACHE = 'breve-4';
 const APP = ['./', 'index.html', 'transcrever.js', 'exemplo.mp3', 'manifest.webmanifest', 'fontes/inter-tight-latin-wght-normal.woff2', 'fontes/inter-tight-latin-wght-italic.woff2', 'icones/icone-192.png'];
 
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(APP)).then(() => self.skipWaiting())));
